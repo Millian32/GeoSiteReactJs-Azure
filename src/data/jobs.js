@@ -68,7 +68,7 @@ export const jobCategories = [
       ['Camp Ripley Training and Community Center', 'Little Falls, MN', 138],
       ['Iowa Maximum Security Prison', 'Fort Madison, IA', 1056],
       ['Veterans Affairs Regional Office', 'Lincoln, NE', 135],
-      ['Lewis and Clark Vistors Center', 'Onawa, IA', 60],
+      ['Lewis and Clark Visitors Center', 'Onawa, IA', 60],
       ['IDOT Motor Vehicle Facility', 'Ankeny, IA', 120],
       ['Crab Orchard NWR', 'Marion, IL', 32],
       ['Pierre Capital Lake Plaza, renovations', 'Pierre, SD', 48],
@@ -103,10 +103,10 @@ export const jobCategories = [
     title: 'Housing',
     projects: [
       ['Assisted Living Center', 'Minot, ND', 39],
-      ['Taboacco Row Townhouses', 'Madison, WI', 36],
+      ['Tobacco Row Townhouses', 'Madison, WI', 36],
       ['Orness Plaza Apartments', 'Mankato, MN', 96],
       ['International Hotel', 'Minot, ND', 114],
-      ['The Evangelical Luthern Good Samaritan Society - National Campus Improvements', 'Sioux Falls, SD', 600],
+      ['The Evangelical Lutheran Good Samaritan Society - National Campus Improvements', 'Sioux Falls, SD', 600],
     ],
   },
   {
