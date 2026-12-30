@@ -18,7 +18,7 @@ export default function Home() {
         involved in many high profile geothermal projects throughout the midwest. From the
         $130,000,000.00 Iowa Maximum Security Prison in Fort Madison, IA working alongside Union
         contractors in a PLA agreement. To the $71,000,000.00 UNL Nebraska Cornhuskers Housing
-        Project. We are equipped with all fusion and excavation equipment for any size job. All or
+        Project. We are equipped with all fusion and excavation equipment for any size job. All our
         employees are certified for HDPE and stay up to date on all the latest geothermal trends.
       </p>
 

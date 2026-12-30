@@ -26,7 +26,7 @@ export default function FlushPurge() {
 
       <p>
         ---PRESSURE TESTING Our purge cart is equipped with pressure gauges on both the supply and
-        return sides, witch allow us to verify the pressure required to circulate the system in both
+        return sides, which allow us to verify the pressure required to circulate the system in both
         directions, and verify the operating pressure set on the field.
       </p>
 
@@ -37,7 +37,7 @@ export default function FlushPurge() {
       </p>
 
       <p>
-        ---CHEMICAL INTRODUCTION GYCAL AND INHIBITORS Our introduction of chemicals ensures no air or
+        ---CHEMICAL INTRODUCTION GLYCOL AND INHIBITORS Our introduction of chemicals ensures no air or
         debris is added during this process and we are capable of injecting additives from barrel or
         tanker containers. We can also soften water to the desired system requirements to pro-long
         the life of the system.
