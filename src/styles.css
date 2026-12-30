@@ -1,0 +1,289 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: #e2e2e2;
+}
+
+body {
+  background-color: #fff;
+  border-top: solid 10px #000;
+  color: #333;
+  font-size: 0.85em;
+  font-family: 'Segoe UI', Verdana, Helvetica, Sans-Serif;
+  margin: 0;
+}
+
+a {
+  color: #333;
+  text-decoration: underline;
+}
+
+a:hover {
+  background-color: #c7d1d6;
+}
+
+h1,
+h2,
+h3 {
+  color: #000;
+  margin-bottom: 0;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+h2 {
+  font-size: 1.75em;
+}
+
+h3 {
+  font-size: 1.2em;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.content-wrapper {
+  margin: 0 auto;
+  max-width: 960px;
+}
+
+/* header and menu */
+.header-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 20px;
+}
+
+.title h1 {
+  color: darkseagreen;
+}
+
+.header-content nav {
+  margin-left: auto;
+}
+
+.menu,
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid #dadada;
+  margin: 20px 0 5px;
+}
+
+.menu a,
+.menu button {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: none;
+  color: #787878;
+  padding: 8px 11px;
+  text-align: left;
+  text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible,
+.menu button:hover,
+.menu button[aria-expanded='true'] {
+  background-color: #8ebc00;
+  color: #fff;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 10;
+  min-width: 100%;
+  white-space: nowrap;
+  background: #fff;
+  border: 1px solid #dadada;
+}
+
+/* main layout */
+#body {
+  background-color: #efeeef;
+  padding-bottom: 35px;
+}
+
+.main-content {
+  background: url('/Images/accent.png') no-repeat;
+  padding-left: 10px;
+  padding-top: 30px;
+}
+
+footer {
+  background-color: #e2e2e2;
+  font-size: 0.8em;
+  height: 100px;
+  overflow: hidden;
+}
+
+/* page elements */
+img {
+  max-width: 100%;
+}
+
+.hero {
+  width: 500px;
+  aspect-ratio: 500 / 350;
+}
+
+.video {
+  display: block;
+  width: 640px;
+  max-width: 100%;
+  aspect-ratio: 640 / 390;
+  border: 0;
+}
+
+.jobs {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.jobs th {
+  font-size: 1.45em;
+  text-align: left;
+  padding: 0.75em 1em 0.75em 0;
+}
+
+.jobs td {
+  padding: 0.25em 2em 0.25em 0;
+}
+
+/* contact tabs */
+.tabs button {
+  border: 1px solid #dadada;
+  border-bottom: 0;
+  background: #fff;
+  color: #787878;
+  padding: 7px 14px;
+  margin-right: 2px;
+}
+
+.tabs button:hover {
+  background: #8ebc00;
+  color: #fff;
+}
+
+.tabs button[aria-selected='true'] {
+  background: #fff;
+  border-color: #7ea700;
+  color: #000;
+}
+
+.tab-panel {
+  min-height: 200px;
+  background: #fff;
+  border: 1px solid #7ea700;
+  padding: 0 12px;
+}
+
+/* photo gallery */
+.gallery {
+  max-width: 625px;
+  background: #fff;
+  border: 1px solid #dadada;
+}
+
+.photos {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  min-height: 460px;
+  padding: 10px;
+}
+
+.photos img {
+  width: 142px;
+  height: 142px;
+  margin: 2px;
+  padding: 2px;
+  object-fit: cover;
+}
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px;
+  border-top: 1px solid #dadada;
+  padding: 6px;
+  color: #787878;
+}
+
+.pager button {
+  min-width: 2.2em;
+  border: 0;
+  background: none;
+  color: inherit;
+  padding: 4px 6px;
+}
+
+.pager button:not(:disabled):hover,
+.pager button[aria-current='page'] {
+  background: #8ebc00;
+  color: #fff;
+}
+
+.pager span {
+  margin-left: auto;
+}
+
+@media (max-width: 850px) {
+  .content-wrapper {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .header-content {
+    display: block;
+  }
+
+  .menu {
+    position: relative;
+    justify-content: center;
+  }
+
+  /* Submenus span the whole menu so they can't run off a narrow screen. */
+  .dropdown {
+    position: static;
+  }
+
+  .dropdown ul {
+    top: auto;
+    right: 0;
+    white-space: normal;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
