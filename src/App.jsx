@@ -49,7 +49,7 @@ export default function App() {
       </header>
 
       <div id="body">
-        <main className="content-wrapper main-content">
+        <main className={pathname === '/' ? 'home-main' : 'content-wrapper main-content'}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/jobs/:category" element={<Jobs />} />

@@ -15,6 +15,32 @@ const open = (url) =>
 
 const shownPhotos = () => screen.getAllByRole('img').map((img) => img.getAttribute('src'))
 
+test('homepage carousel lets visitors choose slides with arrows and indicators', () => {
+  Object.defineProperty(HTMLElement.prototype, 'clientWidth', { configurable: true, value: 960 })
+  try {
+    open('/')
+    expect(screen.getByRole('heading', { name: /quality work/i })).toBeTruthy()
+    expect(screen.getByRole('heading', { name: /what we do/i })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Go to slide 1' }).getAttribute('aria-current')).toBe('true')
+
+    fireEvent.click(screen.getByRole('button', { name: 'Next slide' }))
+    expect(screen.getByRole('heading', { name: /certified professionals/i })).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'Go to slide 2' }).getAttribute('aria-current')).toBe('true')
+
+    fireEvent.transitionEnd(document.querySelector('.home-carousel .swiper-wrapper'))
+    fireEvent.click(screen.getByRole('button', { name: 'Go to slide 3' }))
+    expect(screen.getByRole('heading', { name: /ultra heavy duty/i })).toBeTruthy()
+    fireEvent.transitionEnd(document.querySelector('.home-carousel .swiper-wrapper'))
+    fireEvent.click(screen.getByRole('button', { name: 'Next slide' }))
+    expect(screen.getByRole('heading', { name: /quality work/i })).toBeTruthy()
+    fireEvent.transitionEnd(document.querySelector('.home-carousel .swiper-wrapper'))
+    fireEvent.click(screen.getByRole('button', { name: 'Previous slide' }))
+    expect(screen.getByRole('heading', { name: /ultra heavy duty/i })).toBeTruthy()
+  } finally {
+    delete HTMLElement.prototype.clientWidth
+  }
+})
+
 test('an old gallery URL shows that gallery, 12 photos at a time', () => {
   open('/Home/PicsListView?menuSelected=IowaPrison')
   const total = photos['iowa-prison'].length
